@@ -33,7 +33,7 @@ Agent) is in a separate repository:
 | `NLP_Lab_Week4.ipynb` | Week 4 lab exercises |
 | `NLP_Lab_Week4_exercises.ipynb` | Week 4 extended exercises |
 | `Agents_Complete.ipynb` | Agentic systems — tool use and autonomous workflows |
-| `BM250_Exercise/` | BM25 ranking — keyword-based retrieval |
+| `BM250_Exercise/` | BM25 ranking — keyword-based retrieval | The BM25 notebook expects two PDF files in BM250_Exercise/ (not included for copyright reasons). Any long English PDFs will work.
 | `RAGExercise2/` | RAG pipeline — advanced retrieval and reranking |
 
 ---
