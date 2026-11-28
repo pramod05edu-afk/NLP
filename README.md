@@ -36,8 +36,9 @@ Agent) is in a separate repository:
 | `BM250_Exercise/` | BM25 ranking — keyword-based retrieval | 
 | `RAGExercise2/` | RAG pipeline — advanced retrieval and reranking |
 
-The BM25 notebook expects two PDF files in BM250_Exercise/ (not included for copyright reasons). Any long English PDFs will work.
 ---
+
+The BM25 notebook expects two PDF files in BM250_Exercise/ (not included for copyright reasons). Any long English PDFs will work.
 
 ## Progression
 
